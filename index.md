@@ -2,6 +2,6 @@
 
 **Say my name.**
 
-![breaking bad](breaking bad.jpg)
+![breaking bad](breaking%20bad.jpg)
 
 
