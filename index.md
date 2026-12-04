@@ -4,4 +4,4 @@
 
 ![breaking bad](breaking%20bad.jpg)
 
-[Reveal the answer](answer.html)
+[Reveal the answer](answer.md)
